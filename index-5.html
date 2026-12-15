@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Professional portfolio of Mohammed Saidu Kolo (MSK), Registered Nurse and Registered Burns and Plastic Nurse, with experience in clinical nursing, humanitarian healthcare, leadership and professional development.">
+  <meta name="theme-color" content="#10243a">
+  <title>Mohammed Saidu Kolo, RN, RBPN | Professional Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#10243a;--navy2:#183650;--gold:#b69a61;--ink:#172536;--muted:#617184;--paper:#f6f7f8;--white:#fff;--line:#e3e8ed;--green:#174e46}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(16,36,58,.97);backdrop-filter:blur(12px);color:white;border-bottom:1px solid rgba(255,255,255,.1)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:700;letter-spacing:.12em;font-size:1.08rem}.brand span{color:var(--gold)}
+    .navlinks{display:flex;align-items:center;gap:23px;font-size:.86rem;color:#e3eaf0}.navlinks a:hover{color:#e0c78f}
+    .menu{display:none;background:none;color:white;border:1px solid #ffffff55;border-radius:8px;padding:8px 11px;font:inherit}
+    .hero{background:linear-gradient(120deg,#10243a 0%,#183650 65%,#21465a 100%);color:white;padding:92px 0 86px;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:470px;height:470px;border:1px solid #ffffff18;border-radius:50%;right:-110px;top:-190px;box-shadow:0 0 0 55px #ffffff08,0 0 0 110px #ffffff05}
+    .hero-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:65px;align-items:center;position:relative;z-index:1}
+    .eyebrow{color:#dfc58e;text-transform:uppercase;letter-spacing:.19em;font-size:.75rem;font-weight:700}
+    h1,h2,h3{line-height:1.15;margin:0 0 18px}h1,h2{font-family:"Playfair Display",serif}h1{font-size:clamp(2.8rem,6vw,4.8rem);max-width:760px;font-weight:600;letter-spacing:-.03em}h1 em{color:#dfc58e;font-style:normal}
+    .hero p{color:#d6e0e8;max-width:680px;font-size:1.08rem}.roleline{font-weight:600;color:#fff!important;letter-spacing:.02em}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 19px;border-radius:5px;font-weight:700;font-size:.9rem;border:1px solid transparent;cursor:pointer}.btn.gold{background:var(--gold);color:#13283b}.btn.outline{border-color:#ffffff70;color:white}.btn.dark{background:var(--navy);color:white}
+    .profile-card{background:#ffffff0c;border:1px solid #ffffff25;padding:28px;border-radius:12px;max-width:310px;justify-self:end;width:100%;box-shadow:0 20px 50px #0002}
+    .monogram{width:112px;height:112px;border:1px solid #dfc58e;border-radius:50%;display:grid;place-items:center;color:#dfc58e;font-family:"Playfair Display",serif;font-size:2.6rem;margin:0 auto 19px}
+    .profile-card h3{text-align:center;font-size:1.05rem;margin-bottom:5px}.profile-card .small{text-align:center;color:#d2dce4;font-size:.85rem}
+    .profile-meta{border-top:1px solid #ffffff25;margin-top:22px;padding-top:17px;font-size:.82rem;color:#d2dce4}.profile-meta div{margin:7px 0}
+    section{padding:82px 0}.section-kicker{color:var(--gold);font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;margin-bottom:12px}
+    h2{font-size:clamp(2rem,4vw,3rem);color:var(--navy);letter-spacing:-.02em}.lead{font-size:1.07rem;color:var(--muted);max-width:790px}
+    .about-grid{display:grid;grid-template-columns:1.35fr .75fr;gap:55px;align-items:start}.about-copy p{color:#526274}.side-note{background:white;border:1px solid var(--line);padding:26px;border-radius:9px}.side-note h3{font-size:1rem;color:var(--navy)}.side-note p{font-size:.9rem;color:var(--muted);margin-bottom:0}
+    .pill-row{display:flex;flex-wrap:wrap;gap:9px;margin-top:23px}.pill{font-size:.8rem;border:1px solid #dce3e9;background:#fff;padding:7px 11px;border-radius:30px;color:#385064}
+    .dark-section{background:#edf1f4}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}.card{background:white;border:1px solid var(--line);padding:25px;border-radius:9px}.card .num{font-family:"Playfair Display",serif;color:var(--gold);font-size:1.7rem}.card h3{font-size:1.08rem;color:var(--navy);margin:9px 0}.card p{font-size:.9rem;color:var(--muted);margin:0}
+    .timeline{margin-top:35px;border-left:2px solid #d9c69b;padding-left:28px}.entry{position:relative;padding:0 0 30px}.entry:before{content:"";position:absolute;left:-36px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--gold);border:3px solid var(--paper)}.entry h3{font-size:1.08rem;color:var(--navy);margin-bottom:4px}.entry .sub{color:var(--gold);font-size:.82rem;font-weight:700}.entry p{color:var(--muted);margin:8px 0 0;font-size:.94rem}
+    .research-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:30px}.research{background:white;border:1px solid var(--line);padding:19px 21px;border-radius:8px;font-weight:600;color:#284258}.research:before{content:"↗";color:var(--gold);margin-right:10px}
+    .callout{background:var(--navy);color:white;padding:40px;border-radius:12px;margin-top:42px}.callout h3{font-family:"Playfair Display",serif;font-size:1.8rem}.callout p{color:#d3dfe8;max-width:760px}
+    .contact{background:#10243a;color:white}.contact h2{color:white}.contact .lead{color:#c8d5df}.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px}.contact-box{border:1px solid #ffffff2a;border-radius:10px;padding:25px}.contact-box p{color:#d1dce5;font-size:.92rem}.contact-box a{color:#e0c78f;text-decoration:underline;text-underline-offset:3px}
+    footer{background:#0b1b2b;color:#aebdca;padding:23px 0;font-size:.8rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .notice{font-size:.82rem;color:#7c8996;margin-top:20px}
+    @media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:var(--navy);padding:20px 24px;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.profile-card{justify-self:start;max-width:100%;display:grid;grid-template-columns:100px 1fr;column-gap:18px;align-items:center}.monogram{width:86px;height:86px;font-size:2rem;grid-row:span 2;margin:0}.profile-card h3,.profile-card .small{text-align:left}.profile-meta{grid-column:1/-1}.cards{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.wrap{width:min(100% - 32px,1120px)}.hero{padding:68px 0}.cards,.research-grid{grid-template-columns:1fr}section{padding:62px 0}.profile-card{display:block}.monogram{margin:0 auto 16px}.profile-card h3,.profile-card .small{text-align:center}.callout{padding:27px}.foot{display:block}.foot span{display:block;margin:5px 0}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#home">MSK<span>.</span></a>
+    <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#expertise">Expertise</a><a href="#research">Research</a><a href="#development">Development</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Professional portfolio · Nursing · Humanitarian health</div>
+        <h1>Mohammed Saidu <em>Kolo</em></h1>
+        <p class="roleline">Registered Nurse (RN) · Registered Burns and Plastic Nurse (RBPN)</p>
+        <p>Committed to quality patient care, clinical excellence, humanitarian healthcare, nursing leadership and evidence-informed practice.</p>
+        <div class="actions">
+          <a class="btn gold" href="#about">Explore my profile</a>
+          <a class="btn outline" href="#contact">Professional enquiries</a>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="monogram">MSK</div>
+        <h3>Clinical practice with purpose</h3>
+        <div class="small">Nursing · Humanitarian response · Leadership · Research interests</div>
+        <div class="profile-meta">
+          <div>Based in Nigeria</div>
+          <div>Professional focus: burns care, critical care and perioperative nursing</div>
+          <div>Open to professional and research collaboration</div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <div class="section-kicker">01 / About</div>
+        <h2>A nursing professional driven by care, learning and impact.</h2>
+        <p class="lead">I am a Registered Nurse and Registered Burns and Plastic Nurse with experience across specialised clinical nursing and humanitarian healthcare environments.</p>
+        <p>My professional journey has included clinical practice at the University of Maiduguri Teaching Hospital and humanitarian operational experience with Médecins Sans Frontières (MSF), including assignments associated with MSF Spain (OCBA) and MSF Belgium (OCB) in Borno State, Nigeria.</p>
+        <p>My areas of practice and professional interest include burns and wound management, critical care, infection prevention and control, perioperative nursing, emergency patient management and coordinated, patient-centred care. I value multidisciplinary teamwork, clinical accountability and the consistent application of evidence-informed standards.</p>
+        <p>Alongside clinical practice, I am developing my academic foundation through a Bachelor of Nursing Science programme at the National Open University of Nigeria and Post-Basic Perioperative Nursing studies at the University of Maiduguri Teaching Hospital. I am interested in how effective leadership, professional development and research can strengthen nursing practice and health systems.</p>
+        <div class="pill-row"><span class="pill">Patient-centred care</span><span class="pill">Humanitarian health</span><span class="pill">Clinical leadership</span><span class="pill">Lifelong learning</span></div>
+      </div>
+      <aside class="side-note">
+        <h3>Professional mission</h3>
+        <p>To contribute to safer, more responsive and equitable healthcare through skilled nursing practice, continuous learning, collaborative leadership and advocacy for professional excellence.</p>
+        <hr style="border:0;border-top:1px solid #e3e8ed;margin:22px 0">
+        <h3>Professional interests</h3>
+        <p>Burns and plastic nursing · Critical care · Perioperative nursing · Humanitarian healthcare · Nursing leadership · Clinical research · Infection prevention · Patient safety.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="dark-section" id="experience">
+    <div class="wrap">
+      <div class="section-kicker">02 / Experience</div>
+      <h2>Clinical and humanitarian experience</h2>
+      <p class="lead">Experience shaped by specialised nursing practice, team collaboration and care delivery in demanding clinical and humanitarian contexts.</p>
+      <div class="timeline">
+        <div class="entry">
+          <div class="sub">CLINICAL PRACTICE · NIGERIA</div>
+          <h3>University of Maiduguri Teaching Hospital (UMTH)</h3>
+          <p><strong>Nursing Officer · Burns and Plastic Unit</strong></p>
+          <p>Specialised nursing care, burns and wound management, patient assessment, infection prevention and control, clinical documentation, multidisciplinary coordination and support for safe patient care.</p>
+        </div>
+        <div class="entry">
+          <div class="sub">HUMANITARIAN HEALTHCARE · BORNO STATE</div>
+          <h3>Médecins Sans Frontières (MSF)</h3>
+          <p><strong>Humanitarian nursing and operational experience</strong></p>
+          <p>Professional experience associated with MSF Spain (OCBA) and MSF Belgium (OCB), including work in Gwoza and Maiduguri. Exposure to humanitarian health service delivery, emergency response, clinical coordination, patient management, IPC and multidisciplinary teamwork.</p>
+        </div>
+        <div class="entry">
+          <div class="sub">LEADERSHIP AND TEAM DEVELOPMENT</div>
+          <h3>Clinical supervision and coordination</h3>
+          <p>Experience coordinating nursing activities, supporting staff development, supervising clinical teams, contributing to resource and equipment accountability, and collaborating with nursing and medical leadership.</p>
+        </div>
+      </div>
+      <p class="notice">Employment titles, dates, contract types and detailed responsibilities should be checked against official records before publication.</p>
+    </div>
+  </section>
+
+  <section id="expertise">
+    <div class="wrap">
+      <div class="section-kicker">03 / Areas of expertise</div>
+      <h2>Professional competencies</h2>
+      <div class="cards">
+        <article class="card"><div class="num">01</div><h3>Specialised nursing</h3><p>Burns and plastic nursing, wound management, perioperative nursing and comprehensive patient care.</p></article>
+        <article class="card"><div class="num">02</div><h3>Critical and emergency care</h3><p>Critical care nursing, emergency patient management, clinical assessment and care coordination.</p></article>
+        <article class="card"><div class="num">03</div><h3>Humanitarian healthcare</h3><p>Humanitarian health operations, emergency response, multidisciplinary collaboration and service delivery.</p></article>
+        <article class="card"><div class="num">04</div><h3>Infection prevention and control</h3><p>IPC practices, adherence to protocols, patient safety and continuous improvement of care standards.</p></article>
+        <article class="card"><div class="num">05</div><h3>Leadership and supervision</h3><p>Team coordination, clinical supervision, staff development, resource accountability and communication.</p></article>
+        <article class="card"><div class="num">06</div><h3>Quality and evidence-informed practice</h3><p>Clinical documentation, protocol implementation, quality improvement and patient-centred practice.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark-section" id="research">
+    <div class="wrap">
+      <div class="section-kicker">04 / Research and scholarship</div>
+      <h2>Research interests</h2>
+      <p class="lead">I am interested in research that connects nursing practice, workforce development and health outcomes, particularly in resource-constrained and humanitarian settings.</p>
+      <div class="research-grid">
+        <div class="research">Nursing leadership and workforce productivity</div>
+        <div class="research">Quality of nursing care and patient outcomes</div>
+        <div class="research">Burns epidemiology and wound management</div>
+        <div class="research">Infection prevention and patient safety</div>
+        <div class="research">Humanitarian healthcare and emergency response</div>
+        <div class="research">Nursing education and professional development</div>
+        <div class="research">Healthcare management and health systems strengthening</div>
+        <div class="research">Evidence-based clinical practice</div>
+      </div>
+      <div class="callout">
+        <h3>Academic development</h3>
+        <p><strong>Bachelor of Nursing Science (BNSC) — in progress</strong><br>National Open University of Nigeria (NOUN)</p>
+        <p><strong>Post-Basic Perioperative Nursing — in progress</strong><br>University of Maiduguri Teaching Hospital</p>
+        <p class="notice" style="color:#c5d2dc">Research projects, abstracts, presentations and publications can be added here as they are completed and verified.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="development">
+    <div class="wrap">
+      <div class="section-kicker">05 / Development and contribution</div>
+      <h2>Continuous professional development</h2>
+      <p class="lead">A commitment to strengthening clinical capability, professional standards and the contribution of nurses to healthcare delivery.</p>
+      <div class="cards">
+        <article class="card"><div class="num">A</div><h3>Professional learning</h3><p>Ongoing academic study, clinical learning and development of specialised nursing competencies.</p></article>
+        <article class="card"><div class="num">B</div><h3>Quality improvement</h3><p>Engagement with evidence-based guidelines, patient safety, IPC and improvements in clinical processes.</p></article>
+        <article class="card"><div class="num">C</div><h3>Nursing advocacy</h3><p>Interest in professional accountability, nursing workforce development, education, regulation and healthcare policy.</p></article>
+      </div>
+      <p class="notice">Add verified certificates, awards, training dates, projects and measurable achievements here. No unverified awards or publication claims are included in this starter version.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <div class="section-kicker">06 / Connect</div>
+        <h2>Professional collaboration starts with a conversation.</h2>
+        <p class="lead">I welcome opportunities for professional networking, research collaboration, knowledge exchange, academic engagement and relevant healthcare opportunities.</p>
+      </div>
+      <div class="contact-box">
+        <h3>Contact and professional links</h3>
+        <p><strong>Professional name:</strong> Mohammed Saidu Kolo (MSK)</p>
+        <p><strong>Location:</strong> Nigeria</p>
+        <p><strong>LinkedIn:</strong> <span style="color:#e0c78f">Add your LinkedIn profile URL</span></p>
+        <p><strong>Email:</strong> <span style="color:#e0c78f">Add a professional email address</span></p>
+        <p><strong>CV:</strong> Upload a current, redacted professional CV and link it here.</p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Mohammed Saidu Kolo · MSK</span><span>Professional portfolio · Built for learning, service and impact</span></div></footer>
+<script>
+  const menu=document.getElementById('menu'), links=document.getElementById('navlinks');
+  menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
